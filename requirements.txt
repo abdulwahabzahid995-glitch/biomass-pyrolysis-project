@@ -2,6 +2,6 @@ streamlit
 scikit-learn==1.9.1
 numpy>=2.0
 pandas>=2.2
-matplotlib
+plotly
 joblib
 scipy
